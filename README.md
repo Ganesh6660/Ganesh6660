@@ -1,12 +1,12 @@
 <img src="./start.svg" width="100%" alt="Pixel-art title screen: Ganesh Pattanshetti, World Builder">
 
-My favourite moment is when something that didn't exist this morning starts working. So I keep chasing it, across AI, web, data and whatever the next idea needs.
+My favourite moment is when something that was only in my head starts working on a screen. So I keep chasing it, across AI, web, data and wherever my curiosity goes next.
 
 Not knowing how yet? That's just level one.
 
 <img src="./world-1.svg" width="100%" alt="World 1: Blank page to live app">
 
-**Full-stack development.** Hand me an idea and an empty folder. Interface, API, database: you get back a link that works.
+**Full-stack development.** It starts as a thought I can't leave alone. Then come the interface, the API, the database, and a link that works.
 
 `TypeScript` `JavaScript` `React` `Next.js` `Node.js` `FastAPI` `PHP` `WordPress` `HTML` `CSS`
 
@@ -44,4 +44,6 @@ I read AI research in healthcare and finance, then explain it so anyone can foll
 
 ## Player 2?
 
-Bring the idea everyone said was too much. [LinkedIn](https://www.linkedin.com/in/ganesh-pattanshetti) · [ganesh.r.pattanshetti@gmail.com](mailto:ganesh.r.pattanshetti@gmail.com)
+I have more ideas than hours. If one of these worlds made you curious, come build with me.
+
+[LinkedIn](https://www.linkedin.com/in/ganesh-pattanshetti) · [ganesh.r.pattanshetti@gmail.com](mailto:ganesh.r.pattanshetti@gmail.com)
