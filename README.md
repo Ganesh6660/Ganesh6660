@@ -46,5 +46,7 @@ I read AI research in healthcare and finance, then explain it so anyone can foll
 
 I have more ideas than hours. If one of these worlds made you curious, come build with me.
 
+My portfolio: **[ganesh.pattanshetti.com](https://ganesh.pattanshetti.com)**
+
 <a href="https://www.linkedin.com/in/ganesh-pattanshetti"><img src="./btn-linkedin.svg" width="220" alt="LinkedIn"></a>
-<a href="mailto:ganesh.r.pattanshetti@gmail.com"><img src="./btn-email.svg" width="220" alt="Email me"></a>
+<a href="mailto:ganesh@pattanshetti.com"><img src="./btn-email.svg" width="220" alt="Email me"></a>
